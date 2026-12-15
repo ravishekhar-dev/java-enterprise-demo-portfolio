@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: kafka-core-consumer
+  main:
+    banner-mode: "off"
+    log-startup-info: false
+  kafka:
+    bootstrap-servers: localhost:9092
+    consumer:      
+      group-id: kafka-core-consumer-group
+      auto-offset-reset: earliest
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.apache.kafka.common.serialization.StringDeserializer
